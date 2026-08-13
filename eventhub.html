@@ -75,7 +75,7 @@
 
   .empty-state{border:1.5px dashed var(--line);border-radius:12px;padding:30px 20px;text-align:center;color:var(--ink-soft);font-size:14px;}
 
-  /* ---- ticket card ---- */
+       
   .ticket{display:flex;background:var(--surface);border-radius:14px;border:1.5px solid var(--line);position:relative;margin-bottom:14px;}
   .ticket-stub{width:84px;flex-shrink:0;background:var(--pine);color:#F5F0E3;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:14px 0 0 14px;position:relative;}
   .ticket-stub .month{font-size:12px;letter-spacing:.08em;opacity:.75;}
@@ -661,7 +661,7 @@ function attachMainHandlers(){
       registrations = registrations.filter(r=>!(r.eventId===evId && r.studentEmail===session.email));
       renderMain();
     }));
-  }
+  }    
 }
 
 function addCategory(){
